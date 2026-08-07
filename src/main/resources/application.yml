@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: camp-health-app
+  profiles:
+    active: local
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  info:
+    env:
+      enabled: true
+    app:
+      name: health-app
+      version: 1.0.0

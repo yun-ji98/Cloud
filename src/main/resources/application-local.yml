@@ -1,8 +1,19 @@
 spring:
   datasource:
+    driver-class-name: org.h2.Driver
     url: jdbc:h2:mem:testdb
     username: sa
     password:
+  cloud:
+    aws:
+       s3:
+        bucket: camp-health-yunji-files
+        credentials:
+          access-key: ${AWS_ACCESS_KEY_ID}
+          secret-key: ${AWS_SECRET_ACCESS_KEY}
+
+
+
 
 management:
   endpoint:
